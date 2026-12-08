@@ -1,0 +1,13 @@
+
+> rest-express@1.0.0 dev
+> cross-env NODE_ENV=development tsx server/index.ts
+
+Sat, 07 Feb 2026 09:49:11 GMT express-session deprecated undefined resave option; provide resave option at file:\D:\college%20study%20material\FINAL%20YEAR%20PROJECT\FaceSketchForensics\server\session.ts:1:806
+3:19:11 PM [express] serving on http://127.0.0.1:5000
+Browserslist: browsers data (caniuse-lite) is 16 months old. Please run:
+  npx update-browserslist-db@latest
+  Why you should do it regularly: https://github.com/browserslist/update-db#readme
+
+A PostCSS plugin did not pass the `from` option to `postcss.parse`. This may cause imported assets to be incorrectly transformed. If you've recently added a PostCSS plugin that raised this warning, please contact the package author to fix the issue.
+3:19:37 PM [express] GET /api/auth/user 401 in 6ms :: {"message":"Unauthorized"}
+^C
